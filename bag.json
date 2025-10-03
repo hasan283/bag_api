@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Michael Kors Jet Set Tote",
+    "tag": "luxury everyday",
+    "description": "Spacious and stylish tote bag with gold-tone hardware, ideal for daily use and travel.",
+    "image": "https://i.ibb.co.com/d4zxgLt8/handbag1.png",
+    "price": 298,
+    "currency": "USD",
+    "rating": 4.8,
+    "date": "2025-01-12"
+  },
+  {
+    "id": 2,
+    "name": "Coach Willow Shoulder Bag",
+    "tag": "classic leather",
+    "description": "Elegant leather shoulder bag with turnlock closure, perfect for both casual and formal outfits.",
+    "image": "https://i.ibb.co.com/YFVwXtMW/handbag2.png",
+    "price": 350,
+    "currency": "USD",
+    "rating": 4.7,
+    "date": "2025-01-18"
+  },
+  {
+    "id": 3,
+    "name": "Kate Spade Margaux Satchel",
+    "tag": "modern satchel",
+    "description": "Compact yet spacious satchel with refined pebbled leather and structured design.",
+    "image": "https://i.ibb.co.com/gMvyb0DT/handbag3.png",
+    "price": 379,
+    "currency": "USD",
+    "rating": 4.6,
+    "date": "2025-01-25"
+  },
+  {
+    "id": 4,
+    "name": "Tory Burch Kira Chevron Bag",
+    "tag": "quilted luxury",
+    "description": "Chic quilted leather crossbody with signature logo hardware and adjustable strap.",
+    "image": "https://i.ibb.co.com/twSVDrtX/handbag4.png",
+    "price": 428,
+    "currency": "USD",
+    "rating": 4.9,
+    "date": "2025-02-01"
+  },
+  {
+    "id": 5,
+    "name": "Prada Re-Edition 2005 Nylon Bag",
+    "tag": "designer icon",
+    "description": "Iconic Prada nylon bag with detachable strap, versatile for everyday wear.",
+    "image": "https://i.ibb.co.com/BHMhzfCg/handbag5.png",
+    "price": 1250,
+    "currency": "USD",
+    "rating": 4.9,
+    "date": "2025-02-05"
+  },
+  {
+    "id": 6,
+    "name": "Gucci Marmont Mini Bag",
+    "tag": "premium mini",
+    "description": "Compact designer mini bag with chevron leather and GG logo detail.",
+    "image": "https://i.ibb.co.com/fYRXF4cS/handbag6.png",
+    "price": 980,
+    "currency": "USD",
+    "rating": 4.8,
+    "date": "2025-02-08"
+  },
+  {
+    "id": 7,
+    "name": "Longchamp Le Pliage Tote",
+    "tag": "lightweight travel",
+    "description": "Durable and foldable tote bag, lightweight and practical for travel and daily errands.",
+    "image": "https://i.ibb.co.com/r8mzsDC/handbag7.png",
+    "price": 145,
+    "currency": "USD",
+    "rating": 4.5,
+    "date": "2025-02-12"
+  },
+  {
+    "id": 8,
+    "name": "Chanel Classic Flap Bag",
+    "tag": "timeless luxury",
+    "description": "The iconic Chanel flap bag crafted in quilted lambskin leather with gold-tone chain strap.",
+    "image": "https://i.ibb.co.com/NgGd8xrj/handbag8.png",
+    "price": 7200,
+    "currency": "USD",
+    "rating": 5.0,
+    "date": "2025-02-20"
+  }
+]
